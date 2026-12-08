@@ -1,0 +1,36 @@
+{
+  "query": "What methods improve the security of user accounts?",
+  "documentTitle": "Pasted Academic Text Excerpt",
+  "extractedAt": "2026-11-23T08:27:16.642Z",
+  "meanCosineRelevance": 0.523,
+  "sentences": [
+    {
+      "id": "S3",
+      "page": null,
+      "score": 0.522786,
+      "text": "3. Implementing account lockout policies and biometric verification methods further enhances user security.",
+      "matchedTerms": [
+        {
+          "term": "method",
+          "idfWeight": 1.916,
+          "inSentenceCount": 1
+        },
+        {
+          "term": "secure",
+          "idfWeight": 1.916,
+          "inSentenceCount": 1
+        },
+        {
+          "term": "user",
+          "idfWeight": 1.916,
+          "inSentenceCount": 1
+        },
+        {
+          "term": "account",
+          "idfWeight": 1.916,
+          "inSentenceCount": 1
+        }
+      ]
+    }
+  ]
+}

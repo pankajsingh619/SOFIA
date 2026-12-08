@@ -1,0 +1,180 @@
+[
+  {
+    "filename": "AI-driven Anomaly Detection Model.pdf",
+    "pageSummaries": [
+      {
+        "page": 1,
+        "isMultiColumn": true,
+        "pageWidth": 595.5,
+        "pageHeight": 841.98,
+        "rawItemCount": 281,
+        "colAwareSentenceCount": 37,
+        "naiveSentenceCount": 37,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "International Journal of Computer Application",
+        "firstColSentence": "AI-Driven Anomaly Detection Model for Intrusion Detection Systems (IDS) San"
+      },
+      {
+        "page": 2,
+        "isMultiColumn": true,
+        "pageWidth": 595.5,
+        "pageHeight": 841.98,
+        "rawItemCount": 249,
+        "colAwareSentenceCount": 36,
+        "naiveSentenceCount": 37,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "International Journal of Computer Application",
+        "firstColSentence": "HISTORICALBACKGROUND The evolution of Intrusion Detection Systems (IDS) can"
+      },
+      {
+        "page": 3,
+        "isMultiColumn": true,
+        "pageWidth": 595.5,
+        "pageHeight": 841.98,
+        "rawItemCount": 455,
+        "colAwareSentenceCount": 29,
+        "naiveSentenceCount": 29,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "International Journal of Computer Application",
+        "firstColSentence": " Random Forest: Classifies network packets into \"normal\" or \"suspicious\" c"
+      },
+      {
+        "page": 4,
+        "isMultiColumn": true,
+        "pageWidth": 595.5,
+        "pageHeight": 841.98,
+        "rawItemCount": 335,
+        "colAwareSentenceCount": 44,
+        "naiveSentenceCount": 44,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "International Journal of Computer Application",
+        "firstColSentence": " Elastic search & Kibana(for real - time monitoring and visualization)."
+      }
+    ],
+    "failureLog": [
+      "Page 1: Running header detected (\"International Journal of Computer Applications (09...\"). In naive extraction, headers merge into body text.",
+      "Page 2: Running header detected (\"International Journal of Computer Applications (09...\"). In naive extraction, headers merge into body text.",
+      "Page 2: Detected 5 isolated math symbols. Mathematical expressions risk fragmented tokenization.",
+      "Page 3: Running header detected (\"International Journal of Computer Applications (09...\"). In naive extraction, headers merge into body text.",
+      "Page 3: Detected 11 isolated math symbols. Mathematical expressions risk fragmented tokenization.",
+      "Page 4: Running header detected (\"International Journal of Computer Applications (09...\"). In naive extraction, headers merge into body text."
+    ]
+  },
+  {
+    "filename": "Cybersecurity_Threat_Detection_using_Machine_Learn.pdf",
+    "pageSummaries": [
+      {
+        "page": 1,
+        "isMultiColumn": false,
+        "pageWidth": 612,
+        "pageHeight": 792,
+        "rawItemCount": 34,
+        "colAwareSentenceCount": 14,
+        "naiveSentenceCount": 14,
+        "interleaveCrossovers": 3,
+        "headerSnippet": "None",
+        "firstColSentence": "ISSN: 3006-4023 (Online), Vol."
+      },
+      {
+        "page": 2,
+        "isMultiColumn": false,
+        "pageWidth": 612,
+        "pageHeight": 792,
+        "rawItemCount": 71,
+        "colAwareSentenceCount": 34,
+        "naiveSentenceCount": 34,
+        "interleaveCrossovers": 3,
+        "headerSnippet": "ISSN: 3006-4023 (Online), Vol. 1, Issue 1 Jou",
+        "firstColSentence": "ISSN: 3006-4023 (Online), Vol."
+      },
+      {
+        "page": 3,
+        "isMultiColumn": false,
+        "pageWidth": 612,
+        "pageHeight": 792,
+        "rawItemCount": 25,
+        "colAwareSentenceCount": 15,
+        "naiveSentenceCount": 15,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "40 Amaresh Kumar",
+        "firstColSentence": "40 Amaresh Kumar Through systematic research, we can uncover the strengths "
+      },
+      {
+        "page": 4,
+        "isMultiColumn": false,
+        "pageWidth": 612,
+        "pageHeight": 792,
+        "rawItemCount": 32,
+        "colAwareSentenceCount": 18,
+        "naiveSentenceCount": 18,
+        "interleaveCrossovers": 1,
+        "headerSnippet": "ISSN: 3006-4023 (Online), Vol. 1, Issue 1 Jou",
+        "firstColSentence": "ISSN: 3006-4023 (Online), Vol."
+      }
+    ],
+    "failureLog": [
+      "Page 2: Running header detected (\"ISSN: 3006-4023 (Online), Vol. 1, Issue 1 Journal ...\"). In naive extraction, headers merge into body text.",
+      "Page 3: Running header detected (\"40 Amaresh Kumar...\"). In naive extraction, headers merge into body text.",
+      "Page 4: Running header detected (\"ISSN: 3006-4023 (Online), Vol. 1, Issue 1 Journal ...\"). In naive extraction, headers merge into body text."
+    ]
+  },
+  {
+    "filename": "Intrusion_Detection_System_Using_machine_learning_.pdf",
+    "pageSummaries": [
+      {
+        "page": 1,
+        "isMultiColumn": true,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92,
+        "rawItemCount": 134,
+        "colAwareSentenceCount": 32,
+        "naiveSentenceCount": 33,
+        "interleaveCrossovers": 3,
+        "headerSnippet": "ITM Web of Conferences 46 , 0 (2022) ICEAS'22",
+        "firstColSentence": "Intrusion Detection System Using machine learning Algorithms Rachid Tahri 1"
+      },
+      {
+        "page": 2,
+        "isMultiColumn": true,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92,
+        "rawItemCount": 241,
+        "colAwareSentenceCount": 22,
+        "naiveSentenceCount": 23,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "ITM Web of Conferences 46 , 0 (2022) ICEAS'22",
+        "firstColSentence": "dos 12 264 4 089 reconnaiss 10 491 3 496 ance analysis 2 000 677 backdoor 1"
+      },
+      {
+        "page": 3,
+        "isMultiColumn": true,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92,
+        "rawItemCount": 101,
+        "colAwareSentenceCount": 18,
+        "naiveSentenceCount": 20,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "ITM Web of Conferences 46 , 0 (2022) ICEAS'22",
+        "firstColSentence": "that the model was able to boost accuracy, reduce false alarm rate and shor"
+      },
+      {
+        "page": 4,
+        "isMultiColumn": true,
+        "pageWidth": 595.32,
+        "pageHeight": 841.92,
+        "rawItemCount": 97,
+        "colAwareSentenceCount": 17,
+        "naiveSentenceCount": 18,
+        "interleaveCrossovers": 0,
+        "headerSnippet": "ITM Web of Conferences 46 , 0 (2022) ICEAS'22",
+        "firstColSentence": "Accuracy rate of attacks (NSL-KDD)."
+      }
+    ],
+    "failureLog": [
+      "Page 1: Running header detected (\"ITM Web of Conferences 46 , 0 (2022) ICEAS'22 2003...\"). In naive extraction, headers merge into body text.",
+      "Page 2: Running header detected (\"ITM Web of Conferences 46 , 0 (2022) ICEAS'22 2003...\"). In naive extraction, headers merge into body text.",
+      "Page 3: Running header detected (\"ITM Web of Conferences 46 , 0 (2022) ICEAS'22 2003...\"). In naive extraction, headers merge into body text.",
+      "Page 4: Running header detected (\"ITM Web of Conferences 46 , 0 (2022) ICEAS'22 2003...\"). In naive extraction, headers merge into body text."
+    ]
+  }
+]

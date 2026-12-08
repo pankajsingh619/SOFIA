@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-22T17:11:58.774Z",
+  "results": {
+    "journeyA_bundledDoc": true,
+    "journeyB_pastedTextGrounding": true,
+    "journeyC_thresholdFailureUX": true,
+    "journeyD_txtUpload": true,
+    "errors": []
+  },
+  "consoleLogsCount": 3
+}

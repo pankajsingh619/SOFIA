@@ -1,0 +1,36 @@
+{
+  "name": "sophia",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "node --test tests/nlpEngine.test.js tests/e2eIntegration.test.js",
+    "test:unit": "node --test tests/nlpEngine.test.js",
+    "test:integration": "node --test tests/e2eIntegration.test.js",
+    "test:regression": "node scripts/verify_nlp_regression.mjs",
+    "test:e2e": "node scripts/e2e_browser_test.mjs",
+    "test:docs": "node scripts/verify_real_documents.mjs",
+    "test:all": "npm run test:unit && npm run test:integration && npm run test:regression && npm run test:docs && npm run test:e2e"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "lucide-react": "^1.73.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "autoprefixer": "^10.6.2",
+    "oxlint": "^1.90.0",
+    "postcss": "^8.5.33",
+    "puppeteer-core": "^25.18.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.6"
+  }
+}

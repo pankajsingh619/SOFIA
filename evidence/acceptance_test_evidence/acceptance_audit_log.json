@@ -1,0 +1,59 @@
+{
+  "txtUpload": {
+    "passed": true,
+    "unpaginatedVerified": true,
+    "verbatimExtractionVerified": true
+  },
+  "pastedText": {
+    "passed": true,
+    "sourceVerified": true,
+    "verbatimVerified": true
+  },
+  "cybersecurity15Sentences": {
+    "headingExcluded": true,
+    "hasPhishing": true,
+    "hasFirewalls": true,
+    "hasEncryption": true,
+    "hasMFA": true,
+    "passed": true
+  },
+  "diagnostic4Sentences": {
+    "hasS3": true,
+    "passwordInspectionDocumented": true,
+    "passed": true
+  },
+  "lengthModes": {
+    "Short": {
+      "active": true,
+      "recordedInAudit": true,
+      "passed": true
+    },
+    "Medium": {
+      "active": true,
+      "recordedInAudit": true,
+      "passed": true
+    },
+    "Detailed": {
+      "active": true,
+      "recordedInAudit": true,
+      "passed": true
+    }
+  },
+  "rankingMetrics": {
+    "bm25Active": true,
+    "passed": true
+  },
+  "citations": {
+    "hasBibtex": false,
+    "hasApa": true,
+    "passed": false
+  },
+  "exportJSON": {
+    "filename": "sophia_summary_1795422436642.json",
+    "hasDocumentTitle": true,
+    "hasQuery": true,
+    "sentenceCount": 1,
+    "passed": true
+  },
+  "terminalResults": []
+}
